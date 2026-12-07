@@ -1,262 +1,358 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <!-- ✏️ CAMBIA: tu nombre en la descripción y en el título de la pestaña -->
-  <meta name="description" content="Professional portfolio of Oliver Araúz, Senior at Programa ¡Supérate!">
-  <title>Oliver Araúz | Portfolio</title>
-  <!-- Fuentes de Google Fonts. Puedes cambiarlas en fonts.google.com -->
+  <meta name="description" content="Portafolio digital de Oliver Araúz, Senior del Programa ¡Supérate! JUPÁ en Panamá y futuro profesor de inglés.">
+  <title>Oliver Araúz | Portafolio Digital</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800&display=swap">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-  <!-- =============================================================
-       PLANTILLA · THE FIFTH STAR · SENIORS 2026
-       Busca los comentarios que dicen ✏️ CAMBIA y reemplaza
-       el texto de ejemplo por tu información real, en inglés.
-       Todo lo que ves de "Alex Rivera" es un EJEMPLO.
-       ============================================================= -->
-
   <header>
-    <nav class="contenedor" aria-label="Sections">
-      <!-- ✏️ CAMBIA: tu nombre -->
+    <nav class="contenedor" aria-label="Navegación principal">
       <a href="#home" class="logo">Oliver<span>.</span></a>
-      <button id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="menu">☰</button>
-      <!-- El menú: cada enlace lleva al id de una sección. No lo cambies. -->
+      <div class="nav-controles">
+        <button id="theme-btn" type="button" aria-label="Cambiar entre modo claro y oscuro" title="Cambiar tema">🌙</button>
+        <button id="menu-btn" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">☰</button>
+      </div>
       <ul id="menu">
-        <li><a href="#about">About Me</a></li>
-        <li><a href="#journey">My Journey</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#certifications">Certifications</a></li>
-        <li><a href="#python">Python Projects</a></li>
-        <li><a href="#web">Web Development</a></li>
-        <li><a href="#expotech">Expo Tech</a></li>
-        <li><a href="#achievements">Achievements</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li><a href="#about">Sobre mí</a></li>
+        <li><a href="#journey">Trayectoria</a></li>
+        <li><a href="#skills">Habilidades</a></li>
+        <li><a href="#certifications">Certificaciones</a></li>
+        <li><a href="#python">Proyectos Python</a></li>
+        <li><a href="#web">Desarrollo Web</a></li>
+        <li><a href="#expotech">Expo-Tech</a></li>
+        <li><a href="#achievements">Logros</a></li>
+        <li><a href="#cv">CV</a></li>
+        <li><a href="#contact">Contáctame</a></li>
       </ul>
     </nav>
   </header>
 
   <main>
-    <!-- ================= 1. HOME ================= -->
-    <section id="home" data-listo="si">
+    <!-- ================= 1. INICIO ================= -->
+    <section id="home">
       <div class="contenedor home">
-        <!-- ✏️ CAMBIA: guarda tu foto en img/profile.jpg y usa esta línea:
-             <img class="foto" src="img/profile.jpg" alt="Photo of Alex Rivera">
-             Si no tienes foto autorizada, deja tus iniciales en el círculo. -->
-        <div class="foto" role="img" aria-label="Initials of Oliver Araúz">OA</div>
+        <img class="foto" src="img/oliverperfil.jpg" alt="Foto profesional de Oliver Araúz en el Programa ¡Supérate!">
         <div>
-          <p class="estrellas" aria-label="Five stars">★ ★ ★ ★ ★</p>
+          <p class="estrellas" aria-label="Cinco estrellas">★ ★ ★ ★ ★</p>
           <p class="etiqueta">The Fifth Star · Seniors 2026</p>
-          <!-- ✏️ CAMBIA: tu nombre y tu aspiración profesional -->
           <h1>Oliver Araúz</h1>
-          <p class="rol">Future English Teacher · Senior at Programa ¡Supérate!</p>
+          <p class="rol">Futuro Profesor de Inglés · Senior en Programa ¡Supérate! JUPÁ</p>
           <div class="botones">
-            <a class="btn" href="#python">See my projects</a>
-            <!-- ✏️ CAMBIA: tu usuario de GitHub y de LinkedIn -->
+            <a class="btn" href="#python">Ver mis proyectos</a>
+            <a class="btn borde" href="#cv">Currículum Vitae</a>
             <a class="btn borde" href="https://github.com/OliverArauz" target="_blank" rel="noopener">GitHub</a>
-            <a class="btn borde" href="https://www.linkedin.com/in/your-username" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="btn borde" href="https://www.linkedin.com/in/oliver-ara%C3%BAz-600b93420/" target="_blank" rel="noopener">LinkedIn</a>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ================= 2. ABOUT ME ================= -->
-    <section id="about" data-listo="si">
+    <!-- ================= 2. SOBRE MÍ ================= -->
+    <section id="about">
       <div class="contenedor">
-        <p class="etiqueta">About Me</p>
-        <!-- ✏️ CAMBIA: un título que te describa -->
-        <h2>Languages connect me with the world</h2>
+        <p class="etiqueta">Sobre mí</p>
+        <h2>Los idiomas me conectan con el mundo</h2>
         <div class="texto">
-          <p>I am a senior student at Programa ¡Supérate! in Panama. I love languages because they let me talk with people from different parts of the world and understand their point of view. I am starting with English, and learning it is fun for me.</p>
-          <p>I have taken several TOEIC exams and my English level is intermediate. I am patient when I explain things, and I am energetic and friendly, which helps me work with others.</p>
-          <p><strong>My goal:</strong> to study a Bachelor's degree in Humanities with a specialization in English at the Universidad de Panamá and become an English teacher.</p>
+          <p>Soy estudiante graduando de Bachiller en Ciencias en el Instituto América y Senior del Programa ¡Supérate! Fundación JUPÁ en Panamá. Me apasionan los idiomas porque me permiten conversar con personas de distintas partes del mundo y comprender diferentes puntos de vista.</p>
+          <p>Cuento con certificación TOEIC en inglés (nivel B1) y formación en tecnología, análisis de datos y desarrollo de proyectos. Me caracterizo por mi curiosidad, pensamiento analítico, paciencia para explicar y trato amigable para trabajar en equipo.</p>
+          <p><strong>Mi meta profesional:</strong> estudiar la Licenciatura en Humanidades con especialización en Inglés en la Universidad de Panamá para desempeñarme como profesor de inglés.</p>
         </div>
       </div>
     </section>
 
-    <!-- ================= 3. MY ¡SUPÉRATE! JOURNEY ================= -->
-    <section id="journey" data-listo="si">
+    <!-- ================= 3. MI TRAYECTORIA EN ¡SUPÉRATE! ================= -->
+    <section id="journey">
       <div class="contenedor">
-        <p class="etiqueta">My ¡Supérate! Journey</p>
-        <h2>Three years, three stages</h2>
+        <p class="etiqueta">Mi Trayectoria en ¡Supérate!</p>
+        <h2>Tres años, tres etapas</h2>
         <div class="linea">
           <article class="puesto">
-            <p class="fecha">2024 · 10th grade</p>
+            <p class="fecha">2024 · 10.º grado</p>
             <h3>Freshman</h3>
             <ul>
-              <li>I learned basic English.</li>
-              <li>I started working with the Speak Your Mind books from Macmillan Education.</li>
-              <li>At the hackathon I worked on Second Book, a book-exchange website for students.</li>
+              <li>Consolidé mis bases de inglés con los libros <em>Speak Your Mind</em> de Macmillan Education.</li>
+              <li>Participé en el hackathon creando la propuesta de <strong>Second Book</strong>, una plataforma de intercambio de libros para estudiantes.</li>
             </ul>
           </article>
           <article class="puesto">
-            <p class="fecha">2025 · 11th grade</p>
+            <p class="fecha">2025 · 11.º grado</p>
             <h3>Junior</h3>
-            <ul><li>I moved on to intermediate English topics with Speak Your Mind.</li></ul>
+            <ul>
+              <li>Avancé hacia contenidos de inglés intermedio con <em>Speak Your Mind</em> y fortalecí mis habilidades comunicativas y de liderazgo.</li>
+              <li>Profundicé en herramientas de productividad, análisis de datos y desarrollo web.</li>
+            </ul>
           </article>
           <article class="puesto">
-            <p class="fecha">2026 · 12th grade</p>
+            <p class="fecha">2026 · 12.º grado</p>
             <h3>Senior</h3>
-            <ul><li>I reached intermediate-advanced English with Speak Your Mind.</li></ul>
+            <ul>
+              <li>Alcancé nivel intermedio-avanzado en inglés (TOEIC B1) y obtuve certificaciones internacionales de Microsoft Excel.</li>
+              <li>Desarrollé proyectos con Python e IA (Pokédex) y presenté <strong>Doppy</strong> en Expo-Tech como diseñador UX/UI.</li>
+            </ul>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- ================= 4. TECHNICAL SKILLS ================= -->
-    <section id="skills" data-listo="si">
+    <!-- ================= 4. HABILIDADES ================= -->
+    <section id="skills">
       <div class="contenedor">
-        <p class="etiqueta">Technical Skills</p>
-        <h2>What I work with</h2>
-        <!-- ✏️ CAMBIA: pon SOLO lo que de verdad sabes usar. Cada <li> es una etiqueta. -->
+        <p class="etiqueta">Habilidades</p>
+        <h2>Lo que sé hacer y con qué trabajo</h2>
         <div class="grupos">
           <div>
-            <h3>Languages</h3>
-            <ul class="chips"><li>English (intermediate)</li></ul>
+            <h3>Idiomas</h3>
+            <ul class="chips">
+              <li>Español (Nativo)</li>
+              <li>Inglés (B1 · Intermedio-Avanzado)</li>
+            </ul>
           </div>
           <div>
-            <h3>Office and AI tools</h3>
-            <ul class="chips"><li>Excel</li><li>Microsoft 365</li><li>AI tools</li></ul>
+            <h3>Oficina, Datos e IA</h3>
+            <ul class="chips">
+              <li>Microsoft Excel Avanzado</li>
+              <li>Microsoft 365 (Word y Outlook)</li>
+              <li>Análisis y organización de datos</li>
+              <li>Canva</li>
+              <li>Herramientas de IA</li>
+            </ul>
           </div>
           <div>
-            <h3>Soft Skills</h3>
-            <ul class="chips"><li>Resilience</li><li>Tenacity</li><li>Endurance</li><li>Public speaking</li><li>Emotional management</li><li>Patience</li><li>Clear explanations</li></ul>
+            <h3>Tecnología y Desarrollo</h3>
+            <ul class="chips">
+              <li>Python</li>
+              <li>HTML y CSS</li>
+              <li>JavaScript</li>
+              <li>Diseño UX/UI</li>
+              <li>Prompt Engineering</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Habilidades Blandas</h3>
+            <ul class="chips">
+              <li>Resolución de problemas</li>
+              <li>Pensamiento analítico y lógico</li>
+              <li>Trabajo en equipo</li>
+              <li>Adaptabilidad y aprendizaje rápido</li>
+              <li>Comunicación efectiva</li>
+              <li>Oratoria</li>
+              <li>Paciencia y explicación clara</li>
+              <li>Organización</li>
+            </ul>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ================= 5. CERTIFICATIONS ================= -->
+    <!-- ================= 5. CERTIFICACIONES ================= -->
     <section id="certifications">
       <div class="contenedor">
-        <p class="etiqueta">Certifications</p>
-        <h2>Certifications</h2>
+        <p class="etiqueta">Certificaciones</p>
+        <h2>Certificaciones obtenidas</h2>
         <div class="rejilla">
-          <!-- ✏️ CAMBIA: una tarjeta por certificación.
-               Guarda la insignia en img/certifications/ y cambia el <div class="insignia"> por:
-               <img class="insignia" src="img/certifications/mo-211.png" alt="Excel Expert badge">
-               Copia el enlace de verificación desde Credly o Microsoft Learn. -->
           <article class="card cert">
-            <div class="insignia" aria-hidden="true">Badge</div>
+            <img class="insignia" src="img/certifications/img_excelexpert.png" alt="Insignia de Microsoft Office Specialist: Excel Expert">
             <div>
-              <h3>Microsoft Excel Expert (MO-211)</h3>
-              <p class="entidad">Microsoft · 2026</p>
-              <a class="enlace" href="#" target="_blank" rel="noopener">Verify credential ↗</a>
+              <h3>Microsoft Office Specialist: Excel Expert (Microsoft 365 Apps)</h3>
+              <p class="entidad">Microsoft / Certiport · Mayo 2026</p>
+              <a class="enlace" href="https://www.credly.com/users/oliver-arauz" target="_blank" rel="noopener">Verificar en Credly ↗</a>
+            </div>
+          </article>
+
+          <article class="card cert">
+            <img class="insignia" src="img/certifications/img_excelassociate.png" alt="Insignia de Microsoft Office Specialist: Excel Associate">
+            <div>
+              <h3>Microsoft Office Specialist: Excel Associate (Microsoft 365 Apps)</h3>
+              <p class="entidad">Microsoft / Certiport · 2026</p>
+              <a class="enlace" href="https://www.credly.com/users/oliver-arauz" target="_blank" rel="noopener">Verificar en Credly ↗</a>
+            </div>
+          </article>
+
+          <article class="card cert">
+            <div class="insignia insignia-texto" aria-hidden="true">TOEIC<br>B1</div>
+            <div>
+              <h3>TOEIC (Test of English for International Communication)</h3>
+              <p class="entidad">ETS · Noviembre 2026 · Nivel B1</p>
+              <span class="entidad">Evaluación internacional de inglés</span>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- ================= 6. PYTHON PROJECTS ================= -->
+    <!-- ================= 6. PROYECTOS Y DATOS (PYTHON) ================= -->
     <section id="python">
       <div class="contenedor">
-        <p class="etiqueta">Python Projects</p>
-        <h2>Programming and Data Analysis</h2>
+        <p class="etiqueta">Proyectos y Datos</p>
+        <h2>Programación en Python y Análisis</h2>
         <div class="rejilla">
           <article class="card">
-            <div class="captura vacia">Project screenshot</div>
-            <p class="tipo">Python · 2026</p>
-            <h3>Pokédex in Python</h3>
-            <p><strong>Problem:</strong> <span class="falta">[What was the goal of the project?]</span></p>
-            <p><strong>Solution:</strong> a Pokédex program made in Python.</p>
-            <p class="yo"><strong>My contribution:</strong> <span class="falta">[What did you do in your team?]</span></p>
-            <p><strong>What I learned:</strong> <span class="falta">[What did you learn?]</span></p>
-            <p class="tags">Python</p>
+            <p class="tipo">Python · IA · 2026</p>
+            <h3>Pokédex con IA (Solgaleo)</h3>
+            <p><strong>Problema:</strong> Evitar que una inteligencia artificial invente datos (<em>alucinaciones</em>) o caiga en ataques de <em>prompt injection</em> al responder preguntas sobre un Pokémon.</p>
+            <p><strong>Solución:</strong> Programa en Python que consulta la PokéAPI en tiempo real y conecta la ficha oficial de Solgaleo con Llama 3.3 70B mediante <code>databricks-sdk</code> para responder únicamente con datos verificados en formato JSON.</p>
+            <p class="yo"><strong>Mi aporte:</strong> Junto con mi compañero Kairos, elaboramos la comparación biológica entre Solgaleo y un león real, diseñamos el <code>system prompt</code> estricto (<code>SYSTEM_V3</code>) y ejecutamos pruebas automatizadas con <code>pandas</code> para validar formato, control de <code>temperature</code> y resistencia a ataques.</p>
+            <p><strong>Qué aprendí:</strong> La diferencia entre mensajes <code>system</code> y <code>user</code>, cómo prevenir alucinaciones y <em>jailbreaks</em> en modelos de lenguaje, y por qué es indispensable contrastar la salida de una IA con fuentes reales.</p>
+            <p class="tags">Python · PokéAPI · databricks-sdk · pandas · JSON · Prompt Engineering</p>
             <div class="acciones">
-              <a class="mini borde" href="#" target="_blank" rel="noopener">GitHub</a>
+              <a class="mini borde" href="https://github.com/OliverArauz" target="_blank" rel="noopener">GitHub ↗</a>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- ================= 7. WEB DEVELOPMENT ================= -->
+    <!-- ================= 7. DESARROLLO WEB ================= -->
     <section id="web">
       <div class="contenedor">
-        <p class="etiqueta">Web Development</p>
-        <h2>Web Projects</h2>
+        <p class="etiqueta">Desarrollo Web</p>
+        <h2>Proyectos Web</h2>
         <div class="rejilla">
           <article class="card">
-            <div class="captura vacia">Project screenshot</div>
-            <p class="tipo">Website · Web app</p>
+            <img class="captura" src="img/secondbookoption2.jpeg" alt="Pantallas de inicio, registro y bienvenida de Second Book">
+            <p class="tipo">Aplicación Web · Hackathon</p>
             <h3>Second Book</h3>
-            <p><strong>Problem:</strong> <span class="falta">[What problem did it solve for students?]</span></p>
-            <p><strong>Solution:</strong> a book-exchange website for students. After the hackathon, it became a web app for Expo de Logros.</p>
-            <p class="yo"><strong>My contribution:</strong> <span class="falta">[What did you do in your team?]</span></p>
-            <p><strong>What I learned:</strong> <span class="falta">[What did you learn?]</span></p>
-            <p class="tags"><span class="falta">[Add the tools you used]</span></p>
+            <p><strong>Problema:</strong> Cada año se talan más de 15 mil millones de árboles y se imprimen más de 1.3 mil millones de libros que suelen leerse una sola vez y quedar olvidados, generando desperdicio y limitando el acceso a la lectura.</p>
+            <p><strong>Solución:</strong> Plataforma web de intercambio de libros físicos que permite hacer trueques directos entre lectores, dejar ejemplares en puntos de entrega y obtener emparejamientos justos mediante un sistema de valoración por estado del libro.</p>
+            <p class="yo"><strong>Mi aporte:</strong> Participé desde el hackathon en la ideación de la propuesta y el diseño de las pantallas de bienvenida y registro, priorizando una navegación sencilla y accesible.</p>
+            <p><strong>Qué aprendí:</strong> A transformar una problemática ambiental y educativa en una solución digital concreta, diseñar flujos simples para el usuario y colaborar en equipo bajo tiempos de hackathon.</p>
+            <p class="tags">HTML · CSS · JavaScript · Diseño UI</p>
             <div class="acciones">
-              <a class="mini" href="#" target="_blank" rel="noopener">Live demo</a>
-              <a class="mini borde" href="#" target="_blank" rel="noopener">GitHub</a>
+              <a class="mini borde" href="https://github.com/OliverArauz" target="_blank" rel="noopener">GitHub ↗</a>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- ================= 8. EXPO TECH ================= -->
+    <!-- ================= 8. EXPO-TECH ================= -->
     <section id="expotech">
       <div class="contenedor">
-        <p class="etiqueta">Expo Tech</p>
-        <h2>Expo Tech</h2>
-        <!-- ✏️ CAMBIA: tu proyecto de Expo Tech. Pide permiso antes de publicar fotos donde salgan compañeros. -->
-        <article class="card" style="max-width: 70ch;">
-          <div class="captura vacia">Expo Tech photo</div>
+        <p class="etiqueta">Expo-Tech</p>
+        <h2>Proyecto Expo-Tech 2026</h2>
+        <article class="card card-ancha">
+          <img class="captura" src="img/doppyimg.jpg" alt="Captura de la plataforma web Doppy presentada en Expo-Tech">
+          <p class="tipo">Webapp SaaS · Expo-Tech 2026</p>
           <h3>Doppy</h3>
-          <p><strong>Problem:</strong> <span class="falta">[What problem did pet owners have?]</span></p>
-          <p><strong>Solution:</strong> an app to digitalize and manage veterinary information, so pet owners can stay on top of their pets' care.</p>
-          <p><strong>My role:</strong> <span class="falta">[What was your role?]</span></p>
-          <p><strong>Technologies:</strong> <span class="falta">[Add the tools you used]</span></p>
-          <p><strong>What I learned:</strong> <span class="falta">[What did you learn?]</span></p>
+          <p><strong>Problema:</strong> En Panamá más del 60 % de los hogares tiene mascota, pero muchas clínicas veterinarias aún gestionan los historiales médicos en papel o archivos desconectados, provocando pérdida de registros y retrasos durante emergencias.</p>
+          <p><strong>Solución:</strong> Plataforma SaaS en la nube donde las clínicas administran citas, historiales médicos digitales, vacunas y documentos, mientras los dueños acceden a la información de salud de sus mascotas en cualquier momento y lugar.</p>
+          <p class="yo"><strong>Mi rol:</strong> Diseñador de UX y UI.</p>
+          <p><strong>Tecnologías:</strong> HTML · CSS · JavaScript · Supabase · Vercel · Diseño UX/UI</p>
+          <p><strong>Qué aprendí:</strong> Aprendí a trabajar en equipo bajo presión y contratiempo, cómo desarrollar una webapp funcional, planear precios de suscripciones y hacer publicidad en redes sociales.</p>
+          <div class="acciones">
+            <a class="mini borde" href="https://github.com/Kristelalmanza/doppydeploy" target="_blank" rel="noopener">GitHub del proyecto ↗</a>
+          </div>
         </article>
       </div>
     </section>
 
-    <!-- ================= 9. ACHIEVEMENTS ================= -->
+    <!-- ================= 9. LOGROS Y VALORES ================= -->
     <section id="achievements">
       <div class="contenedor">
-        <p class="etiqueta">Achievements</p>
-        <h2>Achievements and Values in Action</h2>
-        <!-- ✏️ CAMBIA: insignias, reconocimientos, capacitaciones o servicio comunitario.
-             Cuenta una experiencia real en 2 o 3 líneas. -->
+        <p class="etiqueta">Logros y Valores</p>
+        <h2>Logros y Valores en Acción</h2>
         <div class="historias">
-          <div class="historia">
-            <h3>Peer tutor</h3>
-            <p>I helped two classmates with Python before the final exam. Explaining the code to them helped me understand it better.</p>
-          </div>
-          <div class="historia">
-            <h3>Community clean-up day</h3>
-            <p>I volunteered with my ¡Supérate! group to clean a park in my neighborhood.</p>
-          </div>
+          <article class="card historia-card">
+            <img class="captura" src="img/dbaimg.jpg" alt="Voluntariado de Oliver Araúz y su equipo en el Día de las Buenas Acciones 2026">
+            <div>
+              <h3>Día de las Buenas Acciones (DBA 2026)</h3>
+              <p>Participé en la organización de una campaña benéfica junto a mi equipo del Centro ¡Supérate! JUPÁ Panamá, recolectando y organizando donaciones para apoyar a nuestra comunidad.</p>
+            </div>
+          </article>
+          <article class="card historia-card">
+            <div>
+              <h3>Valores ¡Supérate! en acción</h3>
+              <p>Aplico diariamente el espíritu de <em>Raise the Bar</em> y <em>Walk the Extra Mile</em>: perseverancia ante los retos académicos, paciencia para enseñar y acompañar a otros, y compromiso con la excelencia profesional.</p>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- ================= 10. CONTACT ================= -->
+    <!-- ================= 10. CURRÍCULUM VITAE ================= -->
+    <section id="cv">
+      <div class="contenedor">
+        <p class="etiqueta">Currículum Vitae</p>
+        <h2>Resumen de mi Hoja de Vida</h2>
+        <div class="cv-grid">
+          <article class="card">
+            <h3>Formación Académica</h3>
+            <ul class="cv-lista">
+              <li><strong>Programa ¡Supérate! · Fundación JUPÁ</strong><span>2023 – 2026 · Formación en inglés, tecnología, valores y análisis de proyectos.</span></li>
+              <li><strong>Bachiller en Ciencias · Instituto América</strong><span>2021 – 2026 · Educación media en ciencias.</span></li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Perfil y Credenciales Clave</h3>
+            <ul class="cv-lista">
+              <li><strong>Certificaciones:</strong><span>MOS Excel Expert (mayo 2026), MOS Excel Associate (2026) y TOEIC Nivel B1 (noviembre 2026).</span></li>
+              <li><strong>Idiomas:</strong><span>Español (Nativo) e Inglés (B1).</span></li>
+              <li><strong>Enfoque:</strong><span>Educación en inglés, diseño UX/UI, Excel avanzado y análisis de datos.</span></li>
+            </ul>
+          </article>
+        </div>
+        <div class="cv-accion">
+          <a class="btn" href="docs/hojadevidaoliverdiciembre122026.pdf" target="_blank" rel="noopener">Descargar CV en PDF ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 11. CONTÁCTAME ================= -->
     <section id="contact">
       <div class="contenedor">
-        <p class="etiqueta">Contact</p>
-        <h2>Let's connect</h2>
-        <!-- ✏️ CAMBIA: solo correo profesional y enlaces.
-             NUNCA pongas tu cédula, dirección, teléfono ni fecha de nacimiento. -->
-        <div class="contacto">
-          <div class="dato"><span>Email</span><span>alex.rivera.dev@example.com</span></div>
-          <div class="dato"><span>GitHub</span><a href="https://github.com/OliverArauz" target="_blank" rel="noopener">github.com/OliverArauz ↗</a></div>
-          <div class="dato"><span>LinkedIn</span><a href="https://www.linkedin.com/in/your-username" target="_blank" rel="noopener">linkedin.com/in/your-username ↗</a></div>
-          <div class="dato"><span>Location</span><span>Panama</span></div>
+        <p class="etiqueta">Contáctame</p>
+        <h2>Conectemos</h2>
+        <div class="contacto-grid">
+          <div class="contacto">
+            <div class="dato">
+              <span>Correo</span>
+              <div class="dato-accion">
+                <a href="mailto:oliver.arauzeduardo@gmail.com">oliver.arauzeduardo@gmail.com</a>
+                <button id="copy-email" type="button" class="mini borde">Copiar</button>
+              </div>
+            </div>
+            <div class="dato">
+              <span>GitHub</span>
+              <a href="https://github.com/OliverArauz" target="_blank" rel="noopener">github.com/OliverArauz ↗</a>
+            </div>
+            <div class="dato">
+              <span>LinkedIn</span>
+              <a href="https://www.linkedin.com/in/oliver-ara%C3%BAz-600b93420/" target="_blank" rel="noopener">Oliver Araúz ↗</a>
+            </div>
+            <div class="dato">
+              <span>Ubicación</span>
+              <span>Panamá</span>
+            </div>
+          </div>
+
+          <form id="contact-form" class="card form-contacto">
+            <h3>Envíame un mensaje</h3>
+            <label for="nombre">Nombre</label>
+            <input id="nombre" name="nombre" type="text" placeholder="Tu nombre" required>
+
+            <label for="asunto">Asunto</label>
+            <input id="asunto" name="asunto" type="text" placeholder="Motivo del contacto" required>
+
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe tu mensaje aquí..." required></textarea>
+
+            <button type="submit" class="btn">Enviar por correo</button>
+            <p id="form-estado" class="nota" aria-live="polite"></p>
+          </form>
         </div>
       </div>
     </section>
   </main>
 
   <footer>
-    <!-- ✏️ CAMBIA: tu nombre -->
-    <p>© <span id="anio">2026</span> Oliver Araúz · The Fifth Star · Programa ¡Supérate!</p>
-    <p class="lema">From learning to professional excellence.</p>
+    <p>© <span id="anio">2026</span> Oliver Araúz · The Fifth Star · Programa ¡Supérate! JUPÁ</p>
+    <p class="lema">Del aprendizaje a la excelencia profesional.</p>
   </footer>
 
   <script src="js/main.js"></script>
