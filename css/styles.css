@@ -7,32 +7,32 @@
    ✏️ CAMBIA: elige TUS colores. Cambia los códigos de --principal, --acento y --naranja.
    Puedes buscar combinaciones en coolors.co */
 :root {
-  --principal: #1E3A5F;   /* azul marino */
-  --acento: #0F9488;      /* turquesa */
-  --naranja: #EA6A12;     /* para detalles */
-  --fondo: #F6F8FB;
+  --principal: #102542;
+  --acento: #1B4332;
+  --naranja: #B08D57;
+  --fondo: #FAF9F6;
   --superficie: #FFFFFF;
-  --texto: #334155;
+  --texto: #1E293B;
   --suave: #64748B;
   --borde: #E2E8F0;
-  --chip: #E6F4F2;
-  --titulos: "Montserrat", Arial, sans-serif;
-  --cuerpo: "Inter", Arial, sans-serif;
+  --chip: #EDF2EF;
+  --titulos: "Playfair Display", Georgia, serif;
+  --cuerpo: "Plus Jakarta Sans", Arial, sans-serif;
 }
 
 /* Modo oscuro: solo se cambian los colores */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --principal: #9CC3EE; --acento: #2DD4BF; --naranja: #FB923C;
-    --fondo: #0E1726; --superficie: #16213A; --texto: #D5DEEA;
-    --suave: #94A3B8; --borde: #26344F; --chip: #12363A;
+    --principal: #E2E8F0; --acento: #52B788; --naranja: #D4AF7A;
+    --fondo: #0B1320; --superficie: #131E31; --texto: #D5DEEA;
+    --suave: #94A3B8; --borde: #24324A; --chip: #163026;
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
-  --principal: #9CC3EE; --acento: #2DD4BF; --naranja: #FB923C;
-  --fondo: #0E1726; --superficie: #16213A; --texto: #D5DEEA;
-  --suave: #94A3B8; --borde: #26344F; --chip: #12363A;
+  --principal: #E2E8F0; --acento: #52B788; --naranja: #D4AF7A;
+  --fondo: #0B1320; --superficie: #131E31; --texto: #D5DEEA;
+  --suave: #94A3B8; --borde: #24324A; --chip: #163026;
   color-scheme: dark;
 }
 
@@ -73,14 +73,26 @@ header {
   border-bottom: 1px solid var(--borde);
 }
 nav { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 12px; }
-.logo { font-family: var(--titulos); font-weight: 800; color: var(--principal); text-decoration: none; font-size: 1.1rem; }
+.logo { font-family: var(--titulos); font-weight: 700; color: var(--principal); text-decoration: none; font-size: 1.1rem; }
 .logo span { color: var(--acento); }
 #menu { list-style: none; display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 0; padding: 0; }
 #menu a { color: var(--texto); text-decoration: none; font-size: .92rem; font-weight: 500; }
 #menu a:hover { color: var(--acento); }
-#menu-btn {
-  display: none; background: none; border: 1px solid var(--borde); border-radius: 8px;
-  color: var(--principal); font-size: 1.3rem; padding: 4px 12px; cursor: pointer;
+#menu a.activo {
+  text-decoration: underline; text-decoration-color: var(--naranja);
+  text-decoration-thickness: 2px; text-underline-offset: 6px;
+}
+.nav-controles { display: flex; align-items: center; gap: 8px; }
+#theme-btn, #menu-btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 44px; height: 44px; padding: 0;
+  background: none; border: 1px solid var(--borde); border-radius: 8px;
+  color: var(--principal); font-size: 1.3rem; cursor: pointer;
+}
+#menu-btn { display: none; }
+.theme-icon {
+  width: 20px; height: 20px; fill: none; stroke: currentColor;
+  stroke-width: 2; stroke-linecap: round; stroke-linejoin: round;
 }
 
 /* 4. Secciones */
@@ -95,16 +107,16 @@ h2 { font-size: clamp(1.6rem, 3vw, 2.1rem); margin-bottom: 24px; }
 
 /* Home */
 #home { padding-block: 72px 64px; }
-.home { display: grid; grid-template-columns: 180px 1fr; gap: 40px; align-items: center; }
+.home { display: grid; grid-template-columns: 190px 1fr; gap: 40px; align-items: center; }
 .foto {
-  width: 180px; aspect-ratio: 1; border-radius: 50%;
+  width: 190px; height: 190px; flex-shrink: 0; object-fit: cover; border-radius: 50%;
   display: grid; place-items: center;
   background: var(--principal); color: var(--fondo);
   font-family: var(--titulos); font-size: 3.4rem; font-weight: 800;
-  border: 6px solid var(--superficie); box-shadow: 0 0 0 2px var(--acento);
-  object-fit: cover;
+  border: 6px solid var(--naranja); box-shadow: 0 0 0 2px var(--acento);
 }
-#home h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); font-weight: 800; }
+:root[data-theme="dark"] .foto { box-shadow: none; }
+#home h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); font-weight: 700; }
 .rol { font-size: 1.15rem; color: var(--suave); margin-top: 8px; }
 .botones { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
 .btn {
@@ -114,7 +126,7 @@ h2 { font-size: clamp(1.6rem, 3vw, 2.1rem); margin-bottom: 24px; }
 .btn.borde { background: none; color: var(--principal); border: 2px solid var(--principal); }
 
 /* Education: línea de tiempo sencilla */
-.linea { display: grid; gap: 20px; border-left: 3px solid var(--acento); padding-left: 24px; max-width: 65ch; }
+.linea { display: grid; gap: 20px; border-left: 3px solid var(--naranja); padding-left: 24px; max-width: 65ch; }
 .linea h3 { font-size: 1.1rem; }
 .linea .fecha { font-size: .85rem; color: var(--suave); }
 
@@ -200,8 +212,8 @@ h2 { font-size: clamp(1.6rem, 3vw, 2.1rem); margin-bottom: 24px; }
 footer { padding-block: 28px; text-align: center; color: var(--suave); font-size: .85rem; }
 
 /* 5. Celulares */
-@media (max-width: 760px) {
-  #menu-btn { display: block; }
+@media (max-width: 720px) {
+  #menu-btn { display: inline-flex; }
   #menu { display: none; position: absolute; left: 0; right: 0; top: 100%;
     flex-direction: column; gap: 0; background: var(--superficie);
     border-bottom: 1px solid var(--borde);
@@ -209,7 +221,7 @@ footer { padding-block: 28px; text-align: center; color: var(--suave); font-size
   #menu.abierto { display: flex; }
   #menu a { display: block; padding: 10px 0; }
   .home { grid-template-columns: 1fr; text-align: center; gap: 24px; }
-  .foto { margin: 0 auto; width: 150px; font-size: 2.8rem; }
+  .foto { margin: 0 auto; width: 155px; height: 155px; font-size: 2.8rem; }
   .botones { justify-content: center; }
   .dos-columnas { grid-template-columns: 1fr; }
   section { padding-block: 48px; }
