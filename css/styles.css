@@ -205,6 +205,13 @@ h2 { font-size: clamp(1.6rem, 3vw, 2.1rem); margin-bottom: 24px; }
 .dato { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; padding: 14px 18px; background: var(--superficie); border: 1px solid var(--borde); border-radius: 12px; }
 .dato span:first-child { font-weight: 600; color: var(--principal); }
 
+/* Resume */
+.cv-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: 20px; }
+.cv-lista { display: grid; gap: 14px; list-style: none; margin: 0; padding: 0; }
+.cv-lista li { display: grid; gap: 4px; }
+.cv-lista strong { color: var(--principal); }
+.cv-lista span { color: var(--suave); font-size: .92rem; }
+
 /* Lo que todavía falta completar */
 .pendiente { border: 2px dashed var(--naranja) !important; }
 .falta { color: var(--naranja); font-style: italic; }
